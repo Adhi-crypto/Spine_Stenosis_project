@@ -1,0 +1,16 @@
+# Ignore model weights and large files
+phase2/models/unet_phase2.pth
+
+# Ignore Python cache and logs
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Ignore dataset and results if not needed
+phase2/dataset/
+phase2/results/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
